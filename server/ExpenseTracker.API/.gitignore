@@ -1,0 +1,50 @@
+#Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+.vs/
+
+#User-specific
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+#NuGet
+packages/
+*.nupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+#ASP.NET / IIS
+App_Data/
+.publishsettings
+Properties/PublishProfiles/.pubxml.user
+Properties/PublishProfiles/*.pubxml
+PublishScripts/
+
+#Entity Framework (generated)
+**/Migrations/*.Designer.cs
+**/Migrations/*Snapshot.cs
+
+#Secrets / config (commit non-secret appsettings.json)
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+**/secrets.json
+
+#Tests / Coverage
+TestResults/
+coverage/
+coverage.cobertura.xml
+
+#JetBrains / ReSharper
+.idea/
+*.DotSettings.user
+/_ReSharper/
+**/.ReSharper
+**/resharper-info.xml
+
+#Templates / tooling
+.template.config/

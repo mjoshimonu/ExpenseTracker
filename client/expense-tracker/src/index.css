@@ -1,0 +1,97 @@
+/* Reset and base */
+*,
+*::before,
+*::after {
+box-sizing: border-box;
+}
+
+html, body, #root {
+height: 100%;
+}
+
+body {
+margin: 0;
+font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen,
+Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", Arial, sans-serif;
+-webkit-font-smoothing: antialiased;
+-moz-osx-font-smoothing: grayscale;
+background: #f7f8fa;
+color: #121212;
+}
+
+/* Dark mode sensible defaults */
+@media (prefers-color-scheme: dark) {
+body {
+background: #0f1115;
+color: #e6e6e6;
+}
+}
+
+/* Links */
+a {
+color: #1976d2;
+text-decoration: none;
+}
+a:hover {
+text-decoration: underline;
+}
+
+/* App container helpers (optional) */
+.container {
+max-width: 900px;
+margin: 0 auto;
+padding: 16px;
+}
+
+/* Form elements */
+input, select, textarea, button {
+font: inherit;
+}
+
+/* Buttons (non-MUI fallback) */
+button {
+cursor: pointer;
+}
+button:disabled {
+cursor: not-allowed;
+opacity: 0.7;
+}
+
+/* Tables (non-MUI fallback) */
+table {
+border-collapse: collapse;
+width: 100%;
+}
+th, td {
+padding: 8px 6px;
+border-bottom: 1px solid rgba(0,0,0,0.08);
+}
+th {
+text-align: left;
+font-weight: 600;
+}
+
+/* Utility classes */
+.text-right { text-align: right; }
+.text-center { text-align: center; }
+.mt-1 { margin-top: 8px; }
+.mt-2 { margin-top: 16px; }
+.mt-3 { margin-top: 24px; }
+.mb-1 { margin-bottom: 8px; }
+.mb-2 { margin-bottom: 16px; }
+.mb-3 { margin-bottom: 24px; }
+
+/* Improve focus outline for accessibility */
+:focus {
+outline: 2px solid #1976d2;
+outline-offset: 2px;
+}
+:focus:not(:focus-visible) {
+outline: none;
+}
+
+/* Ensure images/videos don’t overflow */
+img, video {
+max-width: 100%;
+height: auto;
+}

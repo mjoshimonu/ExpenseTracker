@@ -1,0 +1,288 @@
+# ------------------------------
+# Global OS / Editor junk
+# ------------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.Trash-*
+
+# IDEs / Editors
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Environment files (root fallback; prefer per-app)
+.env
+.env.*.local
+
+# ------------------------------
+# Node / React (client\expense-tracker/)
+# ------------------------------
+client\expense-tracker/node_modules/
+client\expense-tracker/.pnp/
+client\expense-tracker/.pnp.js
+client\expense-tracker/.yarn/*
+!client\expense-tracker/.yarn/releases/
+!client\expense-tracker/.yarn/plugins/
+!client\expense-tracker/.yarn/sdks/
+!client\expense-tracker/.yarn/versions/
+client\expense-tracker/.parcel-cache/
+client\expense-tracker/.cache/
+client\expense-tracker/coverage/
+client\expense-tracker/dist/
+client\expense-tracker/build/
+client\expense-tracker/.next/
+client\expense-tracker/out/
+client\expense-tracker/.nuxt/
+client\expense-tracker/.turbo/
+client\expense-tracker/.eslintcache
+
+# Lockfiles (choose one per your workflow; otherwise track them)
+# If you want to track lockfiles, remove these lines.
+# client\expense-tracker/package-lock.json
+# client\expense-tracker/yarn.lock
+# client\expense-tracker/pnpm-lock.yaml
+
+# Local env files for React
+client\expense-tracker/.env
+client\expense-tracker/.env.local
+client\expense-tracker/.env.development.local
+client\expense-tracker/.env.test.local
+client\expense-tracker/.env.production.local
+
+# Misc
+client\expense-tracker/.DS_Store
+
+# ------------------------------
+# .NET (server\ExpenseTracker.API/)
+# ------------------------------
+# Build results
+server\ExpenseTracker.API/bin/
+server\ExpenseTracker.API/bin/Debug
+server\ExpenseTracker.API/[Oo]bj/
+server\ExpenseTracker.API/[Ll]og/
+server\ExpenseTracker.API/.vs/
+server\ExpenseTracker.API/.vscode/
+
+# User-specific files
+server\ExpenseTracker.API/**/*.user
+server\ExpenseTracker.API/**/*.userosscache
+server\ExpenseTracker.API/**/*.suo
+server\ExpenseTracker.API/**/*.sln.docstates
+
+# NuGet
+server\ExpenseTracker.API/packages/
+server\ExpenseTracker.API/*.nupkg
+server\ExpenseTracker.API/**/project.lock.json
+server\ExpenseTracker.API/**/project.fragment.lock.json
+server\ExpenseTracker.API/artifacts/
+
+# ASP.NET / IIS
+server\ExpenseTracker.API/App_Data/
+server\ExpenseTracker.API/*.publishsettings
+server\ExpenseTracker.API/Properties/PublishProfiles/*.pubxml.user
+server\ExpenseTracker.API/Properties/PublishProfiles/*.pubxml
+server\ExpenseTracker.API/PublishScripts/
+
+# Entity Framework / Migrations extras (generated)
+server\ExpenseTracker.API/**/Migrations/*.Designer.cs
+server\ExpenseTracker.API/**/Migrations/*Snapshot.cs
+
+# Secrets and config
+server\ExpenseTracker.API/appsettings.Development.json
+server\ExpenseTracker.API/appsettings.Local.json
+server\ExpenseTracker.API/appsettings.*.local.json
+server\ExpenseTracker.API/**/secrets.json
+
+# Coverage / Analysis
+server\ExpenseTracker.API/TestResults/
+server\ExpenseTracker.API/coverage/
+server\ExpenseTracker.API/coverage.cobertura.xml
+
+# Rider / ReSharper
+server\ExpenseTracker.API/.idea/
+server\ExpenseTracker.API/*.DotSettings.user
+server\ExpenseTracker.API/**/_ReSharper*/
+server\ExpenseTracker.API/**/*.ReSharper
+server\ExpenseTracker.API/**/resharper-info.xml
+
+# Templating / scaffolding cache
+server\ExpenseTracker.API/.template.config/
+
+# ------------------------------
+# Root-level Node if present
+# ------------------------------
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ------------------------------
+# Monorepo tooling (optional)
+# ------------------------------
+.turbo/
+nx-cache/
+server/ExpenseTracker.API/bin/Debug/net9.0/appsettings.Development.json
+server/ExpenseTracker.API/bin/Debug/net9.0/appsettings.json
+server/ExpenseTracker.API/bin/Debug/net9.0/Azure.Core.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Azure.Identity.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.deps.json
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.exe
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.pdb
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.runtimeconfig.json
+server/ExpenseTracker.API/bin/Debug/net9.0/ExpenseTracker.API.staticwebassets.endpoints.json
+server/ExpenseTracker.API/bin/Debug/net9.0/Humanizer.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.AspNetCore.OpenApi.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Bcl.AsyncInterfaces.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Build.Locator.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.CodeAnalysis.Workspaces.MSBuild.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Data.SqlClient.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Design.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.Relational.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.EntityFrameworkCore.SqlServer.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Caching.Memory.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Configuration.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.DependencyInjection.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.DependencyModel.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Logging.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Logging.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Options.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Extensions.Primitives.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Identity.Client.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Identity.Client.Extensions.Msal.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.Abstractions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.JsonWebTokens.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.Logging.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.IdentityModel.Tokens.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.OpenApi.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.SqlServer.Server.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Microsoft.Win32.SystemEvents.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Mono.TextTemplating.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Swashbuckle.AspNetCore.Swagger.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerGen.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.ClientModel.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.CodeDom.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Composition.AttributedModel.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Composition.Convention.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Composition.Hosting.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Composition.Runtime.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Composition.TypedParts.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Configuration.ConfigurationManager.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Drawing.Common.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.IdentityModel.Tokens.Jwt.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Memory.Data.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Runtime.Caching.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Security.Cryptography.ProtectedData.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Security.Permissions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/System.Windows.Extensions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/cs/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/de/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/es/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/fr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/it/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ja/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ko/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pl/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/pt-BR/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/ru/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/unix/lib/net6.0/Microsoft.Data.SqlClient.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/unix/lib/net6.0/System.Drawing.Common.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/Microsoft.Data.SqlClient.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/Microsoft.Win32.SystemEvents.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Drawing.Common.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Runtime.Caching.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Security.Cryptography.ProtectedData.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win/lib/net6.0/System.Windows.Extensions.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win-arm/native/Microsoft.Data.SqlClient.SNI.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win-arm64/native/Microsoft.Data.SqlClient.SNI.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win-x64/native/Microsoft.Data.SqlClient.SNI.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/runtimes/win-x86/native/Microsoft.Data.SqlClient.SNI.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/tr/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hans/Microsoft.CodeAnalysis.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.MSBuild.BuildHost.resources.dll
+server/ExpenseTracker.API/bin/Debug/net9.0/zh-Hant/Microsoft.CodeAnalysis.Workspaces.resources.dll
