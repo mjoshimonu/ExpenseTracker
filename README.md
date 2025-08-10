@@ -1,52 +1,61 @@
-Expense Tracker Monorepo
-This repository contains:
+# Expense Tracker Monorepo
 
-client: React frontend
+This monorepo contains both the frontend and backend for the **Expense Tracker** application.
 
-server: .NET (Core) Web API backend
+- **client/** — React frontend
+- **server/** — ASP.NET Core Web API backend
 
-Prerequisites
-Node.js LTS (npm or yarn/pnpm)
+---
 
-.NET SDK (version matching your server project, e.g., .NET 7/8)
+## 📦 Prerequisites
 
-Git
+**Required**
+- [Node.js LTS](https://nodejs.org/) (with npm, yarn, or pnpm)
+- [.NET SDK](https://dotnet.microsoft.com/) (version matching the server project, e.g., .NET 7/8)
+- [Git](https://git-scm.com/)
 
-Optional:
+**Optional**
+- [Docker](https://www.docker.com/) — for containerization
 
-Docker (if you plan to containerize)
+---
 
-Project Structure
-client/ — React app (Vite/CRA/Next, update as applicable)
+## 📂 Project Structure
 
-server/ — ASP.NET Core Web API (e.g., ExpenseTracker.API)
+client/ → React application (Vite, CRA, or Next.js)
+server/ → ASP.NET Core Web API (e.g., ExpenseTracker.API)
 
-Getting Started
-1) Clone
-bash
+yaml
+Copy
+Edit
+
+---
+
+## 🚀 Getting Started
+
+### 1️⃣ Clone the Repository
+```bash
 git clone <your-repo-url>
 cd <repo-name>
-2) Environment Variables
-Frontend (client):
+2️⃣ Environment Variables
+Frontend (client/.env)
+Do not commit secrets. Example:
 
-Create client/.env (do not commit secrets)
-Example:
-
-text
+env
+Copy
+Edit
 VITE_API_BASE_URL=http://localhost:5000
-Backend (server):
-
-Ensure server/appsettings.json exists (commit non-secrets).
-
-Create local overrides (ignored):
+Backend (server/appsettings.json)
+Commit only non-secret values. For local overrides, create:
 
 server/appsettings.Development.json
 
 or server/appsettings.Local.json
 
-Example appsettings.Development.json:
+Example:
 
 json
+Copy
+Edit
 {
   "Logging": {
     "LogLevel": {
@@ -57,75 +66,82 @@ json
   "AllowedHosts": "*",
   "ConnectionStrings": {
     "DefaultConnection": "Server=.;Database=ExpenseTracker;Trusted_Connection=True;TrustServerCertificate=True"
-    },
+  },
   "Cors": {
     "AllowedOrigins": [ "http://localhost:5173", "http://localhost:3000" ]
   }
 }
-3) Install Dependencies
-Client:
+3️⃣ Install Dependencies
+Client
 
 bash
+Copy
+Edit
 cd client
-npm install
-# or: yarn / pnpm install
-Server:
+npm install  # or yarn / pnpm install
+Server
 
 bash
+Copy
+Edit
 cd ../server
 dotnet restore
-4) Run Locally
-Run backend:
+4️⃣ Run Locally
+Backend
 
 bash
+Copy
+Edit
 cd server
 dotnet build
 dotnet run
-# Check console output for the actual URL, e.g., http://localhost:5000 or http://localhost:5217
-Run frontend:
+# Check console output for the actual URL (e.g., http://localhost:5000 or http://localhost:5217)
+Frontend
 
 bash
+Copy
+Edit
 cd ../client
 npm run dev
 # Vite default: http://localhost:5173
 # CRA default: http://localhost:3000
-Update the client VITE_API_BASE_URL to match the server URL.
+Ensure VITE_API_BASE_URL in .env matches the server URL.
 
-Scripts
-Client (from client/):
+📜 Scripts
+Client
 
-npm run dev — start dev server
+npm run dev — start development server
 
-npm run build — production build
+npm run build — build for production
 
 npm run preview — preview production build
 
 npm test — run tests (if configured)
 
-npm run lint — lint (if configured)
+npm run lint — linting (if configured)
 
-Server (from server/):
+Server
 
 dotnet run — run API
 
 dotnet build — build
 
-dotnet test — run tests (if present)
+dotnet test — run tests
 
-dotnet ef … — EF Core commands (if using EF)
+dotnet ef ... — EF Core commands (if applicable)
 
-API
-Base URL:
+🌐 API Overview
+Base URL
 
-Local: http://localhost:5000 (adjust to your actual port)
+Local: http://localhost:5000 (adjust as needed)
 
-Example endpoints (adjust to your implementation):
+Example Endpoints
 
 GET /api/expenses — list expenses
 
 POST /api/expenses — create expense
 
-GET /api/expenses/{id} — get expense by id
+GET /api/expenses/{id} — get expense by ID
 
 PUT /api/expenses/{id} — update expense
 
@@ -133,63 +149,74 @@ DELETE /api/expenses/{id} — delete expense
 
 GET /api/categories — list categories
 
-Error format:
+Error Format
 
-400/404/500 with JSON payload detailing error message (customize per server setup)
+Returns JSON payload with error message for 400/404/500 responses.
 
-CORS:
+CORS
 
-Ensure server allows the client origin(s) in appsettings or Program.cs.
+Configure allowed origins in appsettings.json or Program.cs.
 
-Git and Ignore Rules
-This repo uses separate .gitignore files:
+📁 Git & Ignore Rules
+Separate .gitignore files:
 
-client/.gitignore — ignores node_modules, build artifacts, env files
+client/.gitignore — ignores node_modules, build artifacts, .env
 
-server/.gitignore — ignores bin/obj, user files, local appsettings, test results
+server/.gitignore — ignores bin/obj, local appsettings, test results
 
-If you previously committed build outputs:
+Remove previously committed build outputs:
 
 bash
+Copy
+Edit
 git rm -r --cached client/node_modules client/build
 git rm -r --cached server/**/bin server/**/obj
 git commit -m "Cleanup build outputs"
 git push
-Building for Production
-Client:
+🏗 Building for Production
+Client
 
 bash
+Copy
+Edit
 cd client
 npm run build
-# Outputs to client/dist or build (depending on tooling)
-Server:
+# Outputs to client/dist or build
+Server
 
 bash
+Copy
+Edit
 cd server
 dotnet publish -c Release -o ./publish
-# Outputs self-contained/portable binaries depending on publish options
-You can serve the client separately (static hosting) and run the API on its own domain/subdomain, or proxy through the server.
+You can:
 
-Docker (optional)
-Example (adjust ports and project names):
+Serve the frontend as static files separately.
 
-Backend Dockerfile (server/Dockerfile):
+Proxy frontend requests through the backend.
 
-Base: mcr.microsoft.com/dotnet/aspnet:8.0 (runtime)
+Deploy each independently.
 
-Build stage: mcr.microsoft.com/dotnet/sdk:8.0
+🐳 Docker (Optional)
+Backend (server/Dockerfile)
 
-Expose 5000
+Base: mcr.microsoft.com/dotnet/aspnet:8.0
 
-Frontend Dockerfile (client/Dockerfile):
+Build: mcr.microsoft.com/dotnet/sdk:8.0
 
-Build with node:18-alpine
+Expose: 5000
 
-Serve with nginx:alpine, copy build to /usr/share/nginx/html
+Frontend (client/Dockerfile)
 
-docker-compose.yml (root) example:
+Build: node:18-alpine
 
-text
+Serve: nginx:alpine (copy build to /usr/share/nginx/html)
+
+docker-compose.yml
+
+yaml
+Copy
+Edit
 services:
   api:
     build: ./server
@@ -201,32 +228,36 @@ services:
       - "5173:80"
     environment:
       - VITE_API_BASE_URL=http://localhost:5000
-Testing
-Client:
+🧪 Testing
+Client
 
 bash
+Copy
+Edit
 npm test
-Configure Jest/Vitest/RTL as applicable.
+Configure Jest, Vitest, or RTL as needed.
 
-Server:
+Server
 
 bash
+Copy
+Edit
 dotnet test
-Troubleshooting
-CORS errors: Ensure AllowedOrigins includes your client dev URL.
+🛠 Troubleshooting
+CORS errors → Add your client dev URL to AllowedOrigins.
 
-404s from API: Confirm base URL and route prefixes (e.g., [Route("api/[controller]")]).
+404s from API → Check base URL and route attributes.
 
-Port conflicts: Change ports or stop other processes.
+Port conflicts → Change ports or stop conflicting processes.
 
-Missing envs: Ensure VITE_API_BASE_URL and connection strings are set locally (not committed).
+Missing env vars → Set VITE_API_BASE_URL and connection strings locally.
 
-Contributing
+🤝 Contributing
 Create a feature branch from main
 
-Commit with clear messages
+Commit changes with clear messages
 
-Open a pull request with description and screenshots (if UI)
+Open a pull request (include description and screenshots for UI changes)
 
-License
-Add your chosen license (MIT/Apache-2.0/etc.).
+📄 License
+Choose and add your license (MIT, Apache-2.0, etc.)
